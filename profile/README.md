@@ -44,7 +44,7 @@ Low-Level API Contracts (LLD)
     ↓
 MVP Execution
 
-*The reasoning, wireframes, and architectural decisions behind this flow are fully documented in [`vesta-blueprint`](./vesta-blueprint).*
+*The reasoning, wireframes, and architectural decisions behind this flow are fully documented in [`vesta-blueprint`](https://github.com/vesta-labs-hq/vesta-blueprint).*
 
 ---
 
@@ -52,11 +52,11 @@ MVP Execution
 
 | Repository | Purpose |
 | :--- | :--- |
-| 🧠 **[vesta-blueprint](./vesta-blueprint)** | The brain of the project: Product discovery, UX wireframes, HLD, LLD, and ADRs. |
-| 📱 **[vesta-guest-pwa](./vesta-guest-pwa)** | The React-based Progressive Web App for resort guests. |
-| 🏢 **[vesta-admin-dashboard](./vesta-admin-dashboard)** | The React-based internal portal for resort operations. |
-| ⚙️ **[vesta-core-api](./vesta-core-api)** | The Spring Boot API driving the core business logic. |
-| 🐳 **[vesta-infra](./vesta-infra)** | Docker Compose and DB scripts for local deployment. |
+| 🧠 **[vesta-blueprint](https://github.com/vesta-labs-hq/vesta-blueprint)** | The brain of the project: Product discovery, UX wireframes, HLD, LLD, and ADRs. |
+| 📱 **[vesta-guest-pwa](https://github.com/vesta-labs-hq/vesta-guest-pwa)** | The React-based Progressive Web App for resort guests. |
+| 🏢 **[vesta-admin-dashboard](https://github.com/vesta-labs-hq/vesta-admin-dashboard)** | The React-based internal portal for resort operations. |
+| ⚙️ **[vesta-core-api](https://github.com/vesta-labs-hq/vesta-core-api)** | The Spring Boot API driving the core business logic. |
+| 🐳 **[vesta-infra](https://github.com/vesta-labs-hq/vesta-infra)** | Docker Compose and DB scripts for local deployment. |
 
 ---
 
