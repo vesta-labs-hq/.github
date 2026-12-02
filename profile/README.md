@@ -1,72 +1,42 @@
 # Vesta Labs HQ 🏨
 
-**An event orchestration and guest engagement platform for modern resorts.**
+**We believe great hospitality is about turning a guest's stay into effortless, unforgettable memories—and when guests feel truly guided and cared for, on-property revenue grows naturally without ever feeling like a hard sell.** 
+Vesta brings that belief to life as an open-source guest engagement and revenue orchestration platform—capturing the vacation impulse by connecting live experiences, activity artists, personalized offers, and instant credits in one mobile journey.
 
-Vesta explores how resorts can drive on-property revenue and loyalty by helping guests discover the right experiences at the right time, while giving resort teams a centralized engine for scheduling, targeted offers, and feedback.
+**The Pain Point:** Resorts miss out on high-margin ancillary revenue by making the discovery of offers and experiences hard for guests.
+
+**The Solution:** Vesta cares—proactively notifying and personalizing offers for every guest right on their phone at the exact moment they are ready to engage.
 
 ---
 
 ## 📖 The Origin Story
 
-Vesta started with a simple observation during a family stay at a resort in Yercaud, TN, India.
+Vesta started with a simple observation during a family stay at a resort in India.
 
-The resort offered fantastic experiences—trekking, magic shows, and coffee plantation walks. However, the discovery mechanism was broken. **Printed itineraries in the rooms were static, and keeping the entire resort staff perfectly synced on real-time schedule changes was nearly impossible.** 
+The resort had incredible talent and experiences—guided treks, magic shows, live performances, and coffee plantation walks—but no way to connect those moments to guests at the right time. Itineraries were static, schedules shifted without reaching guests, and booking or paying for activities required manual front-desk coordination.
 
-Because dynamic updates couldn't reach the front desk instantly, the reception became an unintentional information bottleneck. Guests missed out on experiences, and the resort lost out on secondary revenue and engagement.
+Because the discovery and booking loop was broken, the vacation impulse died. **Guests missed out on experiences they would gladly have paid for**, and the resort **missed out on deepening guest loyalty and high-margin ancillary revenue**.
 
-This raised a broader question: *Can technology make resort experiences frictionless to discover, while giving management a system to orchestrate events and push context-aware offers?*
+This sparked Vesta: *a lightweight platform built to make extraordinary guest experiences effortless to discover, book, and monetize.*
 
 ---
 
 ## 📊 The Business Value
 
-Vesta replaces fragmented communication with a synchronized digital ecosystem.
+- **For Guests:** Scan a QR code to get live timings, instant alerts, and thoughtful recommendations right on your phone—making the stay feel effortless and cared for without downloading an app.
+- **For Resorts:** Grow ancillary revenue naturally. When guests receive a relevant offer on their phone at the exact moment they finish an activity or have a free afternoon, they feel looked after—and gladly book and pay in one tap.
 
-| Operational Area | The Legacy Way | The Vesta Way |
+---
+
+## 💡 Solutions
+
+| Solution | How It Helps | Repository |
 | :--- | :--- | :--- |
-| **Activity Discovery** | Static printed flyers. Real-time schedule changes struggle to reach the front desk instantly, creating a communication bottleneck. | Live digital itineraries accessed instantly via QR code. Guests browse the single source of truth and RSVP from their phones. |
-| **Communication** | Relying on physical signage or manual room calls. Weather delays cause confusion and missed events. | Automated push notifications (via PWA) instantly alert RSVPs about schedule changes or venue shifts. |
-| **Upselling & Offers** | Generic mass-marketing emails post-checkout, or passive brochures in the lobby. | Context-aware, targeted offers (e.g., sending a 15% Spa discount to a guest who just finished a 3-hour trek). |
-
----
-
-## 🔬 From Problem to Product
-
-Vesta is engineered with a strict spec-driven development lifecycle. We prioritize design thinking and architectural planning before writing code:
-
-Observation
-    ↓
-Problem Definition
-    ↓
-High-Level Design (HLD)
-    ↓
-Low-Level API Contracts (LLD)
-    ↓
-MVP Execution
-
-*The reasoning, wireframes, and architectural decisions behind this flow are fully documented in [`vesta-blueprint`](https://github.com/vesta-labs-hq/vesta-blueprint).*
-
----
-
-## 🏗️ The Ecosystem
-
-| Repository | Purpose |
-| :--- | :--- |
-| 🧠 **[vesta-blueprint](https://github.com/vesta-labs-hq/vesta-blueprint)** | The brain of the project: Product discovery, UX wireframes, HLD, LLD, and ADRs. |
-| 📱 **[vesta-guest-pwa](https://github.com/vesta-labs-hq/vesta-guest-pwa)** | The React-based Progressive Web App for resort guests. |
-| 🏢 **[vesta-admin-dashboard](https://github.com/vesta-labs-hq/vesta-admin-dashboard)** | The React-based internal portal for resort operations. |
-| ⚙️ **[vesta-core-api](https://github.com/vesta-labs-hq/vesta-core-api)** | The Spring Boot API driving the core business logic. |
-| 🐳 **[vesta-infra](https://github.com/vesta-labs-hq/vesta-infra)** | Docker Compose and DB scripts for local deployment. |
-
----
-
-## 🛠️ Technology Stack
-
-**Frontend:** React · TypeScript  
-**Backend:** Java 21 · Spring Boot 3  
-**Architecture:** Hexagonal Architecture (Ports and Adapters)  
-**Data & Events:** PostgreSQL · Apache Kafka  
-**Infrastructure:** Docker 
+| **Product & System Blueprint** | **Start here:** Product discovery, UX flows, high-level design, and architecture decisions. | [`vesta-blueprint`](https://github.com/vesta-labs-hq/vesta-blueprint) |
+| **Guest Experience App** | Zero-download QR web app for live itineraries, custom offers, 1-tap RSVP, online checkout, and resort credits. | [`vesta-guest-pwa`](https://github.com/vesta-labs-hq/vesta-guest-pwa) |
+| **Resort Operations Portal** | Centralized command center for vendor scheduling, budget-approved offers, participant rosters, and guest feedback. | [`vesta-admin-dashboard`](https://github.com/vesta-labs-hq/vesta-admin-dashboard) |
+| **Orchestration Engine** | Real-time core service powering multi-tenant event schedules, offer delivery, and credit ledgers. | [`vesta-core-api`](https://github.com/vesta-labs-hq/vesta-core-api) |
+| **Deployment Suite** | One-command local environment setup and database initialization scripts. | [`vesta-infra`](https://github.com/vesta-labs-hq/vesta-infra) |
 
 ---
 *An open-source portfolio project architected by [@Sharath7396](https://github.com/Sharath7396).*
