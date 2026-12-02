@@ -1,42 +1,92 @@
 # Vesta Labs HQ 🏨
 
-**We believe great hospitality is about turning a guest's stay into effortless, unforgettable memories—and when guests feel truly guided and cared for, on-property revenue grows naturally without ever feeling like a hard sell.** 
-Vesta brings that belief to life as an open-source guest engagement and revenue orchestration platform—capturing the vacation impulse by connecting live experiences, activity artists, personalized offers, and instant credits in one mobile journey.
+**Every resort has experiences worth discovering. Vesta connects guests to them.**
 
-**The Pain Point:** Resorts miss out on high-margin ancillary revenue by making the discovery of offers and experiences hard for guests.
+Vesta is an open-source guest engagement and experience orchestration platform that helps resorts connect guests with their activities, events, amenities, and services.
 
-**The Solution:** Vesta cares—proactively notifying and personalizing offers for every guest right on their phone at the exact moment they are ready to engage.
+Through a simple QR-enabled mobile experience, guests can discover activities, receive real-time updates, explore personalized offers, and make bookings.
 
----
-
-## 📖 The Origin Story
-
-Vesta started with a simple observation during a family stay at a resort in India.
-
-The resort had incredible talent and experiences—guided treks, magic shows, live performances, and coffee plantation walks—but no way to connect those moments to guests at the right time. Itineraries were static, schedules shifted without reaching guests, and booking or paying for activities required manual front-desk coordination.
-
-Because the discovery and booking loop was broken, the vacation impulse died. **Guests missed out on experiences they would gladly have paid for**, and the resort **missed out on deepening guest loyalty and high-margin ancillary revenue**.
-
-This sparked Vesta: *a lightweight platform built to make extraordinary guest experiences effortless to discover, book, and monetize.*
+For resorts, Vesta simplifies experience management, improves guest participation, and creates opportunities to grow ancillary revenue.
 
 ---
 
-## 📊 The Business Value
+## 🎯 The Problem
 
-- **For Guests:** Scan a QR code to get live timings, instant alerts, and thoughtful recommendations right on your phone—making the stay feel effortless and cared for without downloading an app.
-- **For Resorts:** Grow ancillary revenue naturally. When guests receive a relevant offer on their phone at the exact moment they finish an activity or have a free afternoon, they feel looked after—and gladly book and pay in one tap.
+Resorts invest in incredible experiences, but connecting those experiences with guests isn't always easy.
+
+- **Limited discovery:** Guests often don't know what's available during their stay.
+- **Disconnected communication:** Schedule changes and activity updates don't reach guests in time.
+- **Manual coordination:** Discovering and booking activities often requires front-desk assistance.
+- **Missed opportunities:** Guests miss experiences they'd enjoy, while resorts lose potential participation and revenue.
+
+**The problem isn't a lack of experiences. It's the disconnect between what's available and the guests who could enjoy them.**
+
+## 💡 How Vesta Solves It
+
+Vesta connects the guest journey from discovery to booking.
+
+1. **Discover:** Scan a QR code to access the resort's digital experience without downloading an app.
+2. **Explore:** Browse activities, events, amenities, and personalized offers.
+3. **Engage:** Receive timely notifications, live schedule updates, and relevant recommendations.
+4. **Book:** Reserve activities and complete payments through a seamless mobile experience.
+
+Resorts manage activities, schedules, vendors, offers, and bookings through a centralized operations portal.
 
 ---
 
-## 💡 Solutions
+## 📖 The Story Behind Vesta
 
-| Solution | How It Helps | Repository |
-| :--- | :--- | :--- |
-| **Product & System Blueprint** | **Start here:** Product discovery, UX flows, high-level design, and architecture decisions. | [`vesta-blueprint`](https://github.com/vesta-labs-hq/vesta-blueprint) |
-| **Guest Experience App** | Zero-download QR web app for live itineraries, custom offers, 1-tap RSVP, online checkout, and resort credits. | [`vesta-guest-pwa`](https://github.com/vesta-labs-hq/vesta-guest-pwa) |
-| **Resort Operations Portal** | Centralized command center for vendor scheduling, budget-approved offers, participant rosters, and guest feedback. | [`vesta-admin-dashboard`](https://github.com/vesta-labs-hq/vesta-admin-dashboard) |
-| **Orchestration Engine** | Real-time core service powering multi-tenant event schedules, offer delivery, and credit ledgers. | [`vesta-core-api`](https://github.com/vesta-labs-hq/vesta-core-api) |
-| **Deployment Suite** | One-command local environment setup and database initialization scripts. | [`vesta-infra`](https://github.com/vesta-labs-hq/vesta-infra) |
+Vesta started with a simple observation during a family vacation at a resort in India.
+
+The resort had everything to make a stay memorable: guided treks, magic shows, live performances, cycling, plantation walks, and activities for children.
+
+But discovering these experiences wasn't easy.
+
+There was no convenient way to view the complete activity schedule. Timings changed without timely updates. An early-morning trek could be cancelled after guests had already woken up and prepared. Even simple bookings required manual coordination.
+
+**Great experiences were available, but there was no effective way to connect them with guests at the right time.**
+
+That got me thinking:
+
+*What if guests could discover everything happening at a resort, receive updates in real time, and book experiences directly from their phones?*
+
+That question became Vesta.
 
 ---
-*An open-source portfolio project architected by [@Sharath7396](https://github.com/Sharath7396).*
+
+## 🧩 The Vesta Ecosystem
+
+### Repositories
+
+| Repository | What it does |
+|---|---|
+| [vesta-blueprint](https://github.com/vesta-labs-hq/vesta-blueprint) | Product discovery, requirements, UX flows, system design, and technical decisions. |
+| [vesta-guest-pwa](https://github.com/vesta-labs-hq/vesta-guest-pwa) | QR-enabled guest application for discovering and booking experiences. |
+| [vesta-admin-dashboard](https://github.com/vesta-labs-hq/vesta-admin-dashboard) | Resort operations, activity scheduling, vendor management, offers, and bookings. |
+| [vesta-core-api](https://github.com/vesta-labs-hq/vesta-core-api) | Backend services, business logic, multi-tenancy, and orchestration. |
+| [vesta-infra](https://github.com/vesta-labs-hq/vesta-infra) | Infrastructure, local development, database provisioning, and deployment. |
+
+---
+
+## ⚙️ Engineering Principles
+
+- **Multi-tenancy:** Isolated resort configurations and data.
+- **Domain-Driven Design:** Clearly defined business capabilities and service boundaries.
+- **Event-Driven Architecture:** Coordination of activities, bookings, and notifications.
+- **Scalable Engineering:** Java, Spring Boot, React, and distributed system patterns.
+- **AI-Assisted Development:** Specification-driven workflows and AI agent orchestration.
+
+---
+
+## 🚀 Building Vesta
+
+Vesta is an evolving open-source project built around a real-world hospitality problem.
+
+The repositories document the journey from product discovery and system design to implementation, architectural decisions, and engineering trade-offs.
+
+**Because guests shouldn't have to discover great experiences by accident.**
+
+---
+
+*An independent open-source project by [@Sharath7396](https://github.com/Sharath7396).*  
+*Vesta Labs HQ | Guest Engagement & Experience Orchestration*
